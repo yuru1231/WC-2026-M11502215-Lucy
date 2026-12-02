@@ -1,0 +1,232 @@
+[NR_PHY] Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 63
+[PHY]    [UE0] In synch, rx_offset 53204 samples
+[PHY]    [UE 0] Measured Carrier Frequency offset 57295 Hz
+[PHY]    Initial sync successful, PCI: 0
+[PHY]    Got synch: hw_slot_offset 14, carrier off 57295 Hz, rxgain 0.000000 (DL 2488400000.000000 Hz, UL 1614900000.000000 Hz)
+[PHY]    UE synchronized! decoded_frame_rx=860 UE->init_sync_frame=0 trashed_frames=4
+[PHY]    Resynchronizing RX by 53204 samples
+[HW]     received write reorder clear context
+[NR_RRC] SIB1 decoded
+[NR_RRC] [UE 0] 880:0 Decoding SI
+[NR_RRC] Found SIB2
+[NR_RRC] [UE 0] 897:0 Decoding SI
+[NR_RRC] Found SIB19
+[NR_RRC] Epoch frame 897 ahead by 0 frames
+[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 34.493576 ms, total_ta_drift = -92.096648 µs/s, total_ta_drift_variant = 0.044487 µs/s², ms_since_epoch = 45 ms, computed timing_advance = 264878 samples
+[MAC]    Initialization of 4-Step CBRA procedure
+[NR_MAC] PRACH scheduler: Selected RO Frame 902, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 902.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 2
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][903.2] Received RAR preamble (3) doesn't match the intended RAPID (2)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 912, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 912.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 42
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003d] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003d] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][913.1] Received RAR preamble (43) doesn't match the intended RAPID (42)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 921, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 921.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 51
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 930, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 930.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 10
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 939, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 939.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 30
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][940.1] Received RAR preamble (29) doesn't match the intended RAPID (30)
+[HW]     Satellite orbit: time -349.633522 s, Position = (0.000000, -2579815.609400, 6483489.788031), Velocity = (0.000000, 7022.477661, 2794.281796)
+[HW]     Downlink delay 17.225087 ms, Doppler shift SAT->UE 57.293489 kHz
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 948, Slot 4, Symbol 0, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 948.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0039] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0039] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][949.1] Received RAR preamble (23) doesn't match the intended RAPID (20)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 958, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 958.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 967, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 967.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][968.1] Found RAR with the intended RAPID 62
+[MAC]    received TA command 43
+[NR_MAC] [RAPROC][972.9] RA-Msg3 transmitted
+[NR_MAC] [RAPROC][978.3] RA-Msg3 retransmitted
+[NR_MAC] [RAPROC][983.7] RA-Msg3 retransmitted
+[NR_MAC] [RAPROC][989.1] RA-Msg3 retransmitted
+[MAC]    [UE 0] Contention resolution failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 999, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 999.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][1000.1] Received RAR preamble (4) doesn't match the intended RAPID (6)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 1009, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 1009.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][1010.3] Received RAR preamble (58) doesn't match the intended RAPID (59)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 1018, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 1018.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 3, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 3.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 13, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 13.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[HW]     Satellite orbit: time -348.632569 s, Position = (0.000000, -2572784.918153, 6486282.924366), Velocity = (0.000000, 7025.502998, 2786.666626)
+[HW]     Downlink delay 17.178997 ms, Doppler shift SAT->UE 57.290645 kHz
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 22, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 22.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 31, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 31.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 43
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 40, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 40.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 4
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 50, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 50.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 60
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 59, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 59.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 68, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 68.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 77, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 77.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 87, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 87.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 28
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 96, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 96.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 46
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 106, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 106.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 115, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 115.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[HW]     Satellite orbit: time -347.631615 s, Position = (0.000000, -2565751.202817, 6489068.436628), Velocity = (0.000000, 7028.520076, 2779.048182)
+[HW]     Downlink delay 17.132909 ms, Doppler shift SAT->UE 57.287710 kHz
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 124, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 124.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 133, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 133.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 142, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 142.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 54
+[NR_RRC] [UE 0] Timer T300 expired! No timely response to RRCSetupRequest
+[MAC]    Initialization of 4-Step CBRA procedure
+[NR_MAC] PRACH scheduler: Selected RO Frame 148, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 148.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 19
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 157, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 157.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 166, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 166.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 27
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 175, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 175.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 16
+[NR_RRC] [UE 0] 177:0 Decoding SI
+[NR_RRC] Found SIB19
+[NR_RRC] Epoch frame 177 ahead by 0 frames
+[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 34.213613 ms, total_ta_drift = -92.082435 µs/s, total_ta_drift_variant = 0.044524 µs/s², ms_since_epoch = 45 ms, computed timing_advance = 262728 samples
+[HW]     Satellite orbit: time -346.630661 s, Position = (0.000000, -2558714.470744, 6491846.321903), Velocity = (0.000000, 7031.528894, 2771.426469)
+[HW]     Downlink delay 17.086823 ms, Doppler shift SAT->UE 57.284683 kHz
+[HW]     Satellite orbit: time -345.629707 s, Position = (0.000000, -2551674.732034, 6494616.576204), Velocity = (0.000000, 7034.529446, 2763.801500)
+[HW]     Downlink delay 17.040740 ms, Doppler shift SAT->UE 57.281565 kHz
+[HW]     Satellite orbit: time -344.628753 s, Position = (0.000000, -2544631.993132, 6497379.196994), Velocity = (0.000000, 7037.521730, 2756.173282)
+[HW]     Downlink delay 16.994660 ms, Doppler shift SAT->UE 57.278354 kHz
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] [UE 0] 481:0 Decoding SI
+[NR_RRC] Found SIB19
+[NR_RRC] Epoch frame 481 ahead by 0 frames
+[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[NR_MAC] PRACH scheduler: Selected RO Frame 485, Slot 4, Symbol 0, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 485.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 33.933710 ms, total_ta_drift = -92.067230 µs/s, total_ta_drift_variant = 0.044563 µs/s², ms_since_epoch = 45 ms, computed timing_advance = 260579 samples
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 494, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 494.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][495.1] Received RAR preamble (21) doesn't match the intended RAPID (20)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 503, Slot 4, Symbol 10, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 503.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0043] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][504.1] Received RAR preamble (52) doesn't match the intended RAPID (55)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 512, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 512.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 19
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 521, Slot 4, Symbol 8, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 521.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[HW]     Satellite orbit: time -343.627871 s, Position = (0.000000, -2537586.774767, 6500133.980968), Velocity = (0.000000, 7040.505525, 2748.542378)
+[HW]     Downlink delay 16.948585 ms, Doppler shift SAT->UE 57.275049 kHz
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][522.1] Received RAR preamble (36) doesn't match the intended RAPID (38)
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 531, Slot 4, Symbol 2, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 531.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][532.3] Received RAR preamble (17) doesn't match the intended RAPID (18)
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[NAS]    [UE 0] Received NR_NAS_CONN_RELEASE_IND: cause OTHER
+[NR_MAC] [UE0] Initializing MAC
+[PHY]    SSB position provided
+[NR_PHY] Starting sync detection
+[PHY]    [UE thread Synch] Running Initial Synch 
+[NR_PHY] Starting cell search with center freq: 2488400000, bandwidth: 25. Scanning for 1 number of GSCN.
+[NR_PHY] Scanning GSCN: 0, with SSB offset: 60, SSB Freq: 0.000000
+[PHY]    Initial sync: pbch decoded sucessfully, ssb index 0
+[PHY]    pbch rx ok. rsrp:51 dB/RE, adjust_rxgain:-1 dB
+[NR_PHY] Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 59
+[PHY]    [UE0] In synch, rx_offset 60884 samples
+[PHY]    [UE 0] Measured Carrier Frequency offset 57273 Hz
+[PHY]    Initial sync successful, PCI: 0
+[PHY]    Got synch: hw_slot_offset 16, carrier off 57273 Hz, rxgain 0.000000 (DL 2488400000.000000 Hz, UL 1614900000.000000 Hz)
+[PHY]    UE synchronized! decoded_frame_rx=538 UE->init_sync_frame=0 trashed_frames=4
+[PHY]    Resynchronizing RX by 60884 samples
+[HW]     received write reorder clear context
+(base) lucy@lucy-virtual-machine:~/openairinterface5g-v2.4.0$ sudo dmesg -T | grep -Ei \
+'segfault|nr-uesoftmodem|killed process' | tail -n 5
+[三 十二  2 08:29:14 2026] UL__actor[7321]: segfault at 20 ip 00005ef48f70ab9a sp 00007e81d0588e30 error 4 in nr-uesoftmodem[5ef48f4c9000+25c000] likely on CPU 5 (core 5, socket 0)
+[三 十二  2 09:47:17 2026] UL__actor[191807]: segfault at 20 ip 00005e910ddb8b9a sp 000076020558ae30 error 4 in nr-uesoftmodem[5e910db77000+25c000] likely on CPU 3 (core 3, socket 0)
+[三 十二  2 10:15:37 2026] UL__actor[268898]: segfault at 20 ip 00005dcecb559b9a sp 000078722bd87e30 error 4 in nr-uesoftmodem[5dcecb318000+25c000] likely on CPU 0 (core 0, socket 0)
+(base) lucy@lucy-virtual-machine:~/openairinterface5g-v2.4.0$ pgrep -af 'nr-softmodem|nr-uesoftmodem|tracer/record'
+265349 sudo -E env RFSIMULATOR=server stdbuf -oL -eL ./cmake_targets/ran_build/build/nr-softmodem -O ci-scripts/conf_files/gnb.sa.band254.u0.25prb.rfsim.ntn-leo.conf --rfsim --gNBs.[0].plmn_list.[0].mcc 208 --gNBs.[0].plmn_list.[0].mnc 95 --gNBs.[0].tracking_area_code 40960 --gNBs.[0].amf_ip_address.[0].ipv4 192.168.70.132 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 --T_stdout 2
+265351 sudo -E env RFSIMULATOR=server stdbuf -oL -eL ./cmake_targets/ran_build/build/nr-softmodem -O ci-scripts/conf_files/gnb.sa.band254.u0.25prb.rfsim.ntn-leo.conf --rfsim --gNBs.[0].plmn_list.[0].mcc 208 --gNBs.[0].plmn_list.[0].mnc 95 --gNBs.[0].tracking_area_code 40960 --gNBs.[0].amf_ip_address.[0].ipv4 192.168.70.132 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 --T_stdout 2
+265352 ./cmake_targets/ran_build/build/nr-softmodem -O ci-scripts/conf_files/gnb.sa.band254.u0.25prb.rfsim.ntn-leo.conf --rfsim --gNBs.[0].plmn_list.[0].mcc 208 --gNBs.[0].plmn_list.[0].mnc 95 --gNBs.[0].tracking_area_code 40960 --gNBs.[0].amf_ip_address.[0].ipv4 192.168.70.132 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 --T_stdout 2
+265353 ./cmake_targets/ran_build/build/nr-softmodem -O ci-scripts/conf_files/gnb.sa.band254.u0.25prb.rfsim.ntn-leo.conf --rfsim --gNBs.[0].plmn_list.[0].mcc 208 --gNBs.[0].plmn_list.[0].mnc 95 --gNBs.[0].tracking_area_code 40960 --gNBs.[0].amf_ip_address.[0].ipv4 192.168.70.132 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 --T_stdout 2
+265354 ./cmake_targets/ran_build/build/nr-softmodem -O ci-scripts/conf_files/gnb.sa.band254.u0.25prb.rfsim.ntn-leo.conf --rfsim --gNBs.[0].plmn_list.[0].mcc 208 --gNBs.[0].plmn_list.[0].mnc 95 --gNBs.[0].tracking_area_code 40960 --gNBs.[0].amf_ip_address.[0].ipv4 192.168.70.132 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF 192.168.70.129 --gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU 192.168.70.129 --T_stdout 2
+265870 ./cmake_targets/ran_build/build/common/utils/T/tracer/record -d common/utils/T/T_messages.txt -o lab6-artifacts/Lab6-NTN.raw -on WIRESHARK
