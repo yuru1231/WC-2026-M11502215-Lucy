@@ -1,0 +1,611 @@
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 550.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][551.1] Received RAR preamble (34) doesn't match the intended RAPID (33)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 560.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 3
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][561.1] Received RAR preamble (0) doesn't match the intended RAPID (3)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 570.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][571.1] Received RAR preamble (36) doesn't match the intended RAPID (38)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 580.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 51
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 590.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][591.1] Received RAR preamble (57) doesn't match the intended RAPID (58)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 600.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 36
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 610.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 4
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 620.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][621.2] Found RAR with the intended RAPID 20
+[PHY]    PRACH [UE 0] in frame.slot 653.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 53
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][654.1] Received RAR preamble (55) doesn't match the intended RAPID (53)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 663.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 28
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][664.1] Received RAR preamble (31) doesn't match the intended RAPID (28)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 673.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 683.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 34
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 693.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 16
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 703.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 713.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 16
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 723.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 733.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 743.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 7
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 753.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 46
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 763.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 773.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 783.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 4
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 793.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 2
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 803.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 49
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 813.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 15
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 823.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[PHY]    PRACH [UE 0] in frame.slot 825.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 14
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 835.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 845.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 51
+[NR_RRC] Found SIB19
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 133.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 143.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 49
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][144.1] Received RAR preamble (50) doesn't match the intended RAPID (49)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 153.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 61
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 163.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 173.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 1
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][174.1] Received RAR preamble (0) doesn't match the intended RAPID (1)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 183.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 21
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 193.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 15
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 246.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 36
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][247.1] Received RAR preamble (37) doesn't match the intended RAPID (36)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 256.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 22
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][257.1] Received RAR preamble (23) doesn't match the intended RAPID (22)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 266.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 10
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][267.1] Received RAR preamble (8) doesn't match the intended RAPID (10)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 276.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 51
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 286.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 12
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 296.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 34
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][297.1] Received RAR preamble (33) doesn't match the intended RAPID (34)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 306.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][307.1] Found RAR with the intended RAPID 11
+[PHY]    PRACH [UE 0] in frame.slot 338.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 61
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][339.1] Received RAR preamble (63) doesn't match the intended RAPID (61)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 348.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][349.2] Received RAR preamble (57) doesn't match the intended RAPID (58)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 358.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 0
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 368.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 378.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 388.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 49
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 398.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 408.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 418.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 40
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 428.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 48
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 438.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 448.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 458.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 12
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 468.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 60
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 478.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 488.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 5
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 498.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 54
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 508.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 60
+[PHY]    PRACH [UE 0] in frame.slot 511.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 2
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 521.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 23
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 531.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 39
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 541.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 26
+[NR_RRC] Found SIB19
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 853.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 26
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 863.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][864.1] Received RAR preamble (26) doesn't match the intended RAPID (25)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 873.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 49
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 883.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 45
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 893.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 16
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][894.1] Received RAR preamble (19) doesn't match the intended RAPID (16)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 903.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][904.1] Received RAR preamble (57) doesn't match the intended RAPID (58)
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 949.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 13
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][950.1] Received RAR preamble (15) doesn't match the intended RAPID (13)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 959.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][960.1] Received RAR preamble (60) doesn't match the intended RAPID (63)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 969.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 34
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 979.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][980.1] Received RAR preamble (19) doesn't match the intended RAPID (17)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 989.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 7
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 999.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 1009.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 47
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][1010.1] Found RAR with the intended RAPID 47
+[PHY]    PRACH [UE 0] in frame.slot 17.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 53
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][18.1] Received RAR preamble (55) doesn't match the intended RAPID (53)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 27.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 37
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][28.1] Received RAR preamble (36) doesn't match the intended RAPID (37)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 37.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 42
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 46.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][47.1] Found RAR with the intended RAPID 20
+[PHY]    PRACH [UE 0] in frame.slot 78.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 8
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 88.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 98.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 8
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 108.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 118.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 56
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 128.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 15
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 138.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 148.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 2
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 158.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 21
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 168.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 34
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 178.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 60
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 188.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 198.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 9
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 208.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 19
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 218.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 35
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 228.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 35
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 251.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][252.1] Received RAR preamble (60) doesn't match the intended RAPID (62)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 261.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][262.1] Received RAR preamble (61) doesn't match the intended RAPID (63)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 271.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 281.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][282.1] Received RAR preamble (17) doesn't match the intended RAPID (18)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 291.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 46
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 301.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 46
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 311.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 19
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][312.1] Received RAR preamble (16) doesn't match the intended RAPID (19)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 321.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][322.1] Received RAR preamble (31) doesn't match the intended RAPID (29)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 331.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 341.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][342.3] Received RAR preamble (28) doesn't match the intended RAPID (29)
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 389.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 30
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 398.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 14
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][399.1] Received RAR preamble (15) doesn't match the intended RAPID (14)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 408.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 417.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 29
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 427.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 1
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][428.1] Received RAR preamble (0) doesn't match the intended RAPID (1)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 437.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 36
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 447.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 32
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 457.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 32
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][458.3] Found RAR with the intended RAPID 32
+[PHY]    PRACH [UE 0] in frame.slot 490.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][491.1] Received RAR preamble (54) doesn't match the intended RAPID (52)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 500.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 42
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][501.1] Received RAR preamble (41) doesn't match the intended RAPID (42)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 510.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 43
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 520.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 36
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 529.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 0
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 539.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 43
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 549.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 40
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 559.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 21
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 568.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 44
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 577.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 41
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 587.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 597.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 51
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 607.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 617.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 626.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 636.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 44
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 646.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 50
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 656.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 7
+[PHY]    PRACH [UE 0] in frame.slot 662.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 671.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 44
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 680.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 28
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 689.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 26
+[NR_RRC] Found SIB19
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 997.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 1006.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 21
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][1007.2] Received RAR preamble (22) doesn't match the intended RAPID (21)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 1016.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][1017.1] Received RAR preamble (63) doesn't match the intended RAPID (6)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 1.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 12
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][2.1] Received RAR preamble (14) doesn't match the intended RAPID (12)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 11.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 48
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 21.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 3
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 70.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 13
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][71.1] Received RAR preamble (14) doesn't match the intended RAPID (13)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 80.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][81.1] Received RAR preamble (19) doesn't match the intended RAPID (18)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 90.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 8
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][91.1] Received RAR preamble (10) doesn't match the intended RAPID (8)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 100.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 43
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][101.1] Received RAR preamble (41) doesn't match the intended RAPID (43)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 109.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 57
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 118.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][119.1] Received RAR preamble (17) doesn't match the intended RAPID (18)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 128.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 12
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 138.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 49
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 148.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 21
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][149.1] Received RAR preamble (22) doesn't match the intended RAPID (21)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 157.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 198.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 24
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][199.2] Received RAR preamble (25) doesn't match the intended RAPID (24)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 208.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 46
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][209.1] Received RAR preamble (47) doesn't match the intended RAPID (46)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 217.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 47
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 227.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 30
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 236.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 5
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][237.1] Received RAR preamble (4) doesn't match the intended RAPID (5)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 245.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 4
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 255.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 63
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 265.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][266.1] Found RAR with the intended RAPID 25
+[PHY]    PRACH [UE 0] in frame.slot 297.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][298.3] Received RAR preamble (16) doesn't match the intended RAPID (18)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 307.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][308.1] Received RAR preamble (10) doesn't match the intended RAPID (11)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 316.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 21
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 325.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 8
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 334.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 0
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 344.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 40
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 354.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 1
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 363.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 45
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 373.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 382.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 391.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 2
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 401.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 23
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 411.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 47
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 420.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 430.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 439.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 22
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 449.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 9
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 459.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 56
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 469.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 43
+[PHY]    PRACH [UE 0] in frame.slot 470.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 479.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 49
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 488.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 497.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 47
+[NR_RRC] Found SIB19
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 805.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 4
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 814.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 24
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][815.1] Received RAR preamble (25) doesn't match the intended RAPID (24)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 823.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 45
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 833.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 7
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 843.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 45
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][844.1] Received RAR preamble (44) doesn't match the intended RAPID (45)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 853.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 58
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][854.1] Received RAR preamble (57) doesn't match the intended RAPID (58)
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    PRACH [UE 0] in frame.slot 862.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[PHY]    Initial sync successful, PCI: 0
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 902.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 0, first_nonzero_root_idx 0, preambleIndex = 2
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][903.2] Received RAR preamble (3) doesn't match the intended RAPID (2)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 912.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 42
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][913.1] Received RAR preamble (43) doesn't match the intended RAPID (42)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 921.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 51
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 930.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 10
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 939.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 30
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][940.1] Received RAR preamble (29) doesn't match the intended RAPID (30)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 948.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][949.1] Received RAR preamble (23) doesn't match the intended RAPID (20)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 958.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 967.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][968.1] Found RAR with the intended RAPID 62
+[PHY]    PRACH [UE 0] in frame.slot 999.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][1000.1] Received RAR preamble (4) doesn't match the intended RAPID (6)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 1009.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 14, first_nonzero_root_idx 0, preambleIndex = 59
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][1010.3] Received RAR preamble (58) doesn't match the intended RAPID (59)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 1018.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 17
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 3.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 13.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 62
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 22.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 31.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 43
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 40.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 4
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 50.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 15, first_nonzero_root_idx 0, preambleIndex = 60
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 59.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 2, first_nonzero_root_idx 0, preambleIndex = 11
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 68.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 77.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 87.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 28
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 96.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 11, first_nonzero_root_idx 0, preambleIndex = 46
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 106.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 115.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 1, first_nonzero_root_idx 0, preambleIndex = 6
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 124.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 7, first_nonzero_root_idx 0, preambleIndex = 31
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 133.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 25
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 142.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 54
+[PHY]    PRACH [UE 0] in frame.slot 148.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 19
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 157.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 166.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 6, first_nonzero_root_idx 0, preambleIndex = 27
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 175.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 16
+[NR_RRC] Found SIB19
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] Found SIB19
+[PHY]    PRACH [UE 0] in frame.slot 485.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 494.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 5, first_nonzero_root_idx 0, preambleIndex = 20
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][495.1] Received RAR preamble (21) doesn't match the intended RAPID (20)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 503.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 55
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][504.1] Received RAR preamble (52) doesn't match the intended RAPID (55)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 512.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 19
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 521.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 9, first_nonzero_root_idx 0, preambleIndex = 38
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][522.1] Received RAR preamble (36) doesn't match the intended RAPID (38)
+[MAC]    [UE 0] RAR reception failed
+[PHY]    PRACH [UE 0] in frame.slot 531.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 4, first_nonzero_root_idx 0, preambleIndex = 18
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][532.3] Received RAR preamble (17) doesn't match the intended RAPID (18)
+[MAC]    [UE 0] RAR reception failed
+[NR_RRC] RRC moved into IDLE state
+[PHY]    Initial sync successful, PCI: 0
+
+
